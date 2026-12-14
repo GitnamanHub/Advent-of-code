@@ -1,2 +1,5 @@
 .DS_Store
 **/.DS_Store
+Sample_test_case.txt
+Test_case.txt
+**/*.out

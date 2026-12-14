@@ -6,7 +6,7 @@
 using namespace std;
 
 int main() {
-    ifstream file("Testcase.txt");
+    ifstream file("./Test_case.txt");
     int num;
     vector<int> vec;
     while(file>>num) {

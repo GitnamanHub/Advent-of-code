@@ -1,8 +1,13 @@
 #include <iostream>
 #include <fstream>
-#include <vector>
+#include <string>
 using namespace std;
 
 int main() {
-    ifstream file("input2.txt");
+    ifstream file("./Sample_test_case.txt");
+    string input;
+    file >> input;
+    file.close();
+
+    
 }
